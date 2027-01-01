@@ -129,4 +129,9 @@ Article metadata lives in `src/data/blogs.ts`, while the Markdown source is stor
 - **GitHub**: [@darshan02parmar](https://github.com/darshan02parmar)
 - **LinkedIn**: [Parmar Darshan](https://linkedin.com/in/parmar-darshan)
 
+<div align="center">
+
+<sub>© 2027 Darshan Parmar. All rights reserved.</sub>
+
+</div>
 
