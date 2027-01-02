@@ -131,7 +131,16 @@ Article metadata lives in `src/data/blogs.ts`, while the Markdown source is stor
 
 <div align="center">
 
-<sub>© 2027 Darshan Parmar. All rights reserved.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00C6FF,50:7B2FF7,100:F72585&section=footer" width="100%" />
+
+  <br/>
+
+  <h3>✨ © 2027 Darshan Parmar</h3>
+
+  <p>
+    <sub>All Rights Reserved • Crafted with ❤️ and Code</sub>
+  </p>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F72585,50:7B2FF7,100:00C6FF&section=footer" width="100%" />
 
 </div>
-
